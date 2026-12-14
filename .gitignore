@@ -1,0 +1,7 @@
+/out/
+/out-pilot/
+__pycache__/
+*.pyc
+*.tar
+*.whl
+.venv/
