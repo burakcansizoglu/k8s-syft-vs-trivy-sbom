@@ -2,6 +2,8 @@
 
 Which software bill of materials can answer your release question? Build one Linux/amd64 Orders image, inspect it twice and follow a dependency through a CycloneDX import. You do not need a cluster, a registry login or a vulnerability database.
 
+[Nextrazen walkthrough · What Syft and Trivy found in the same container image](https://www.nextrazen.com/blog/syft-vs-trivy-for-your-first-container-sbom)
+
 The [Dockerfile](Dockerfile) builds a receipt for order XLII. The build stage uses roman to convert XLII to 42 and tomli-w to write a file. The final stage copies that file and the two application libraries. It renders `Order #42` using Jinja2 and checks the result without network access. The Python base already includes pip and its bundled libraries.
 
 <p align="center"><img src="docs/compare-sboms.png" width="510" alt="Check two exports of the same image against known runtime packages, then verify the records after import."></p>
